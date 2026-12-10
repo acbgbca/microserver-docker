@@ -1,6 +1,6 @@
 services:
   xmltvguide:
-    image: ghcr.io/acbgbca/xmltvguide:latest@sha256:c9e7b64515831556b0b59fb7a6cbfe57cb79f20b366a780eabada9398fa65bff
+    image: ghcr.io/acbgbca/xmltvguide:latest@sha256:036d86db06a36ab761adeae0b4b5d5325261c707189362f484cc671e84bf2725
     container_name: xmltvguide
     user: 9001:9001
     restart: unless-stopped

@@ -1,6 +1,6 @@
 services:
   beets:
-    image: lscr.io/linuxserver/beets:2.14.1@sha256:94c3689c43f4ef99ccfe6b117c62c4d779734f8f773b53736b1223cc5c36901e
+    image: lscr.io/linuxserver/beets:2.15.0@sha256:2744bef471b92c01f9868dc7c3b9838933cccf137388ef82935f63c29e9b4f47
     container_name: beets
     user: 9001:9001
     restart: unless-stopped
@@ -49,7 +49,7 @@ services:
       - /mnt/data8tb/downloads:/app/downloads
       - ./aurral:/config
   lidarr:
-    image: lscr.io/linuxserver/lidarr:latest@sha256:c4285344c994b34e1ae7db8d57c1702dcfe88b8e10c98a0cdf0f74aba8b58b9c
+    image: lscr.io/linuxserver/lidarr:latest@sha256:d5d36bde027db0f0a220998405133b91f2e0bb72126a581677457c05a251d6e4
     container_name: lidarr
     labels:
       - traefik.enable=true

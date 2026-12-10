@@ -1,7 +1,7 @@
 ---
 services:
   minecraft:
-    image: ghcr.io/acbgbca/minecraft-bedrock:1.26.66.1@sha256:011e3187808f2b615c19ac21ad2d0bbad38f5232f4d8326d2f4374ab0befe197
+    image: ghcr.io/acbgbca/minecraft-bedrock:1.26.70.3@sha256:d747209361a6049f2a5d201fd1f6b7d533fd96f15ea5ff546b8e126f26b75735
     container_name: minecraft
     environment:
       - UID=9001

@@ -1,7 +1,7 @@
 
 services:
   prowlarr:
-    image: ghcr.io/linuxserver/prowlarr:latest@sha256:2806c9b763810589c42157730d547c293639e55c7610e9f5069314854639ec48
+    image: ghcr.io/linuxserver/prowlarr:latest@sha256:425932f2e287921add8ce5378730de5120e4375f697006d948f1cd6abc209f67
     container_name: prowlarr
     labels:
       - traefik.enable=true

@@ -16,7 +16,7 @@ services:
       - './extensions:/var/www/FreshRSS/extensions'
     restart: 'unless-stopped'
   rssbridge:
-    image: rssbridge/rss-bridge@sha256:a543223e151d0a3eb0ffbcadd58e5352f9cfe706e1cc3c5e198786a674e4673f
+    image: rssbridge/rss-bridge@sha256:36ccdcff16ca43cf1eb61e8fa277b820c03468070ee5a7c2c5010646a32124dd
     container_name: rssbridge
     labels:
       - traefik.enable=true
@@ -30,7 +30,7 @@ services:
         aliases:
           - rssbridge.$DOMAIN # So I can copy and paste the URLs without needing to change the host
   playwrightproxy:
-    image: ghcr.io/acbgbca/pw-scraper:0.235@sha256:4165b0bfa7f26b555ec543aaac8a3d79a830bbf81e7ae79f33db774149140823
+    image: ghcr.io/acbgbca/pw-scraper:0.238@sha256:f23e9f35ca076bd3db76f5b89cf93d5143dcd3fde17e90b7e522f2ed8fdcfc8a
     container_name: playwrightproxy
     environment:
       - LOG_LEVEL="debug"
