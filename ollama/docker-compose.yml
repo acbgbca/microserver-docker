@@ -1,6 +1,6 @@
 services:
   ollama:
-    image: ollama/ollama:0.40.21@sha256:8079c3b9ed3c128e1eb2f5f59157f5ad895b7050eb8a9fcd4c06f496b282c3fd
+    image: ollama/ollama:0.40.22@sha256:d7edb5650ebf7affccf385e66c64dd65c73bb4d49b8d56f9d1250f5873ffcc06
     ports:
       - 11434:11434
     labels:
@@ -29,7 +29,7 @@ services:
               count: 1
               capabilities: [gpu]
   openwebui:
-    image: ghcr.io/open-webui/open-webui:main@sha256:e395a16445712837b23b3ac3a23b9c02040a06b0db9fb6a5b95e68893ee5ee6c
+    image: ghcr.io/open-webui/open-webui:main@sha256:b238714030eb583760e1d0f33c62ca13d7a3b82c16bbb8e050c4b06cb7c2ed3b
     container_name: openwebui
     labels:
       - traefik.enable=true
@@ -88,7 +88,7 @@ services:
       - ./deepresearch:/root/.config/local_deep_research
   searxng:
     container_name: searxng
-    image: docker.io/searxng/searxng:latest@sha256:a31763b7af3caf6ae9aac1816ba774214eb550252e06a4998f276ded8d60461b
+    image: docker.io/searxng/searxng:latest@sha256:dd79ab04f65f3a68b5fcf5530b6fb51958b2e1e965c9e771318571e600fcd5f2
     restart: unless-stopped
     labels:
       - traefik.enable=true

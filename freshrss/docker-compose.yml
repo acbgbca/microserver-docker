@@ -16,7 +16,7 @@ services:
       - './extensions:/var/www/FreshRSS/extensions'
     restart: 'unless-stopped'
   rssbridge:
-    image: rssbridge/rss-bridge@sha256:36ccdcff16ca43cf1eb61e8fa277b820c03468070ee5a7c2c5010646a32124dd
+    image: rssbridge/rss-bridge@sha256:807693c71881ab02ce3bf03b1397a43e7782eedcb1690fb011e95f912bbe1cd6
     container_name: rssbridge
     labels:
       - traefik.enable=true
