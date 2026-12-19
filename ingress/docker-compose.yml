@@ -5,7 +5,7 @@ services:
     ports:
       - "${PORT}:${PORT}"
     volumes:
-      - ./jellyfin.conf:/etc/nginx/conf.d/jellyfin.conf:ro
+      - ./jellyfin.conf:/etc/nginx/conf.d/default.conf:ro
       - ./etc_letsencrypt:/etc/letsencrypt:ro
     restart: 'unless-stopped'
     networks:
