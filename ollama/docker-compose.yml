@@ -54,7 +54,7 @@ services:
       start_period: 30s
       start_interval: 5s
   deepresearch:
-    image: localdeepresearch/local-deep-research:1.10.7@sha256:ce95481a35d3eebc2c1ae7bd34fad426108c3fb8d1a22f66c9e772276869c2f0
+    image: localdeepresearch/local-deep-research:2.1.0@sha256:f3ac72fbfbcb0cccdff2ce98e0732f1d5ae7b0ace89e7320d5bc7c11c78b92b2
     restart: unless-stopped
     container_name: deepresearch
     labels:
