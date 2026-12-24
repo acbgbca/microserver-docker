@@ -1,7 +1,7 @@
 ---
 services:
   ittools:
-    image: ghcr.io/sharevb/it-tools:latest@sha256:b7c24d62015f9e7050ceb15b878c6e7e9af5010f273abfe18507a61d6ccc5ede
+    image: ghcr.io/sharevb/it-tools:latest@sha256:49e2833aba2fab86d6283dd1893cda142e973e01fd777190cafcc9583b2adaca
     container_name: ittools
     labels:
       - traefik.enable=true
