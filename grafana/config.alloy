@@ -62,6 +62,29 @@ loki.source.journal "journal" {
 	}
 }
 
+loki.relabel "router" {
+  forward_to = []
+  rule {
+    source_labels = ["__syslog_message_app_name"]
+    target_label  = "app"
+  }
+  rule {
+    source_labels = ["__syslog_message_severity"]
+    target_label  = "level"
+  }
+}
+
+loki.source.syslog "router" {
+  listener {
+    address       = "0.0.0.0:1514"
+    protocol      = "udp"
+    syslog_format = "rfc3164"
+    labels        = { job = "router", host = "flint2" }
+  }
+  relabel_rules = loki.relabel.router.rules
+  forward_to    = [loki.write.default.receiver]
+}
+
 loki.write "default" {
 	endpoint {
 		url = "http://loki:3100/loki/api/v1/push"
